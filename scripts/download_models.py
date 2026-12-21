@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
-"""Download the open base model into open_source_models/.
+"""Download the open base model and the FactorLLM 1.0 checkpoints into open_source_models/.
 
 Supported aliases:
   qwen3.8-27b
+  factorllm-1.0-qwen3.8-27b-report
+  factorllm-1.0-qwen3.8-27b-library
+  factorllm-1.0-qwen3.8-27b-distill
 
 Examples:
   python scripts/download_models.py --models qwen3.8-27b --source modelscope
@@ -30,6 +33,15 @@ MODEL_SPECS = {
         "hf": "Qwen/Qwen3.8-27B",
         "modelscope": "Qwen/Qwen3.8-27B",
         "approx_gb": 56,
+    },
+    **{
+        f"factorllm-1.0-qwen3.8-27b-{variant}": {
+            "local_dir": f"factorllm-1.0-qwen3.8-27b-{variant}",
+            "hf": f"alphaend-labs/factorllm-1.0-qwen3.8-27b-{variant}",
+            "modelscope": f"alphaendlabs/factorllm-1.0-qwen3.8-27b-{variant}",
+            "approx_gb": 56,
+        }
+        for variant in ("report", "library", "distill")
     },
 }
 

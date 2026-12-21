@@ -18,6 +18,18 @@
 
 同时支持 **OpenAI 兼容 API** 和**本地 Hugging Face / ModelScope 权重**。题目和 prompt 均为中文。
 
+## 模型
+
+技术报告评测的 3 个 FactorLLM 1.0 模型都是在 Qwen3.8-27B 上用 200 条样本微调的，区别在于训练数据的来源：
+
+| 模型 | 训练数据 | Hugging Face | ModelScope |
+| --- | --- | --- | --- |
+| `factorllm-1.0-qwen3.8-27b-report` | 研报全文因子挖掘 | [alphaend-labs](https://huggingface.co/alphaend-labs/factorllm-1.0-qwen3.8-27b-report) | [alphaendlabs](https://modelscope.cn/models/alphaendlabs/factorllm-1.0-qwen3.8-27b-report) |
+| `factorllm-1.0-qwen3.8-27b-library` | 因子库生成与组合 | [alphaend-labs](https://huggingface.co/alphaend-labs/factorllm-1.0-qwen3.8-27b-library) | [alphaendlabs](https://modelscope.cn/models/alphaendlabs/factorllm-1.0-qwen3.8-27b-library) |
+| `factorllm-1.0-qwen3.8-27b-distill` | 经回测筛选的强模型输出 | [alphaend-labs](https://huggingface.co/alphaend-labs/factorllm-1.0-qwen3.8-27b-distill) | [alphaendlabs](https://modelscope.cn/models/alphaendlabs/factorllm-1.0-qwen3.8-27b-distill) |
+
+每个模型卡都写了训练设置和该模型的评测结果。下载方法见[开源模型权重](#开源模型权重local-后端)。
+
 ## 目录结构
 
 ```text
@@ -135,7 +147,7 @@ uv run python scripts/download_models.py --models qwen3.8-27b --source modelscop
 HF_ENDPOINT=https://hf-mirror.com uv run python scripts/download_models.py --models qwen3.8-27b --source hf
 ```
 
-权重下载到 `open_source_models/<别名>/`，和 `configs/default.yaml` 里默认的 `model_path` 一致。脚本只下载基座；微调模型 `factorllm-1.0-qwen3.8-27b-*` 也按同样的方式放到 `open_source_models/<别名>/`，见 [docs/local_models.md](docs/local_models.md)。
+微调模型也用同样的方式下载，例如 `--models factorllm-1.0-qwen3.8-27b-report,factorllm-1.0-qwen3.8-27b-library`。权重下载到 `open_source_models/<别名>/`，和 `configs/default.yaml` 里默认的 `model_path` 一致，见 [docs/local_models.md](docs/local_models.md)。
 
 ### 用 vLLM 跑本地模型（推荐）
 

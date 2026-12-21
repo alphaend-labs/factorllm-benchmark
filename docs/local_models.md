@@ -9,6 +9,10 @@ python scripts/setup_workspace.py
 # Base model. ModelScope by default; use --source hf outside mainland China
 python scripts/download_models.py --models qwen3.8-27b --source modelscope
 HF_ENDPOINT=https://hf-mirror.com python scripts/download_models.py --models qwen3.8-27b --source hf
+
+# FactorLLM 1.0 checkpoints (comma-separated aliases)
+python scripts/download_models.py --source modelscope \
+    --models factorllm-1.0-qwen3.8-27b-report,factorllm-1.0-qwen3.8-27b-library,factorllm-1.0-qwen3.8-27b-distill
 ```
 
 Layout convention: one directory per alias, `open_source_models/<alias>/`,
@@ -18,12 +22,11 @@ in `configs/default.yaml` follow this layout.
 | Alias | Weights |
 |---|---|
 | `qwen3.8-27b` | Base model `Qwen/Qwen3.8-27B` (downloaded by the script) |
-| `factorllm-1.0-qwen3.8-27b-report` | Fine-tuned on 200 report examples |
-| `factorllm-1.0-qwen3.8-27b-library` | Fine-tuned on 200 factor-library examples |
-| `factorllm-1.0-qwen3.8-27b-distill` | Fine-tuned on 200 distilled examples |
+| `factorllm-1.0-qwen3.8-27b-report` | Fine-tuned on 200 report examples ([HF](https://huggingface.co/alphaend-labs/factorllm-1.0-qwen3.8-27b-report), [ModelScope](https://modelscope.cn/models/alphaendlabs/factorllm-1.0-qwen3.8-27b-report)) |
+| `factorllm-1.0-qwen3.8-27b-library` | Fine-tuned on 200 factor-library examples ([HF](https://huggingface.co/alphaend-labs/factorllm-1.0-qwen3.8-27b-library), [ModelScope](https://modelscope.cn/models/alphaendlabs/factorllm-1.0-qwen3.8-27b-library)) |
+| `factorllm-1.0-qwen3.8-27b-distill` | Fine-tuned on 200 distilled examples ([HF](https://huggingface.co/alphaend-labs/factorllm-1.0-qwen3.8-27b-distill), [ModelScope](https://modelscope.cn/models/alphaendlabs/factorllm-1.0-qwen3.8-27b-distill)) |
 
-The fine-tuned checkpoints are not published yet: place them at the matching
-paths before evaluating them.
+All four aliases are downloaded by the script.
 
 To keep weights elsewhere, set `FACTORLLM_MODEL_ROOT` in `.env`:
 

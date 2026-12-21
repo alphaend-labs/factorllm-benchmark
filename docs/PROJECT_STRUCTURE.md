@@ -36,7 +36,7 @@ factorllm-benchmark/
 ├── docs/                        # This file, CODE_PROVENANCE.md, local model guide, vLLM guide (vllm.md)
 ├── scripts/
 │   ├── setup_workspace.py       #   Create runtime directories, print a readiness checklist
-│   ├── download_models.py       #   Fetch the open base model weights
+│   ├── download_models.py       #   Fetch the base model and FactorLLM 1.0 weights
 │   ├── serve_vllm.py            #   Serve a local alias with vLLM (docs/vllm.md)
 │   ├── download_qlib_data.py    #   Fetch Qlib cn_data
 │   ├── refresh_experiment_summary.py # Rebuild a finished run's summaries

@@ -22,6 +22,20 @@ tiers:
 Both **OpenAI-compatible APIs** and **local Hugging Face / ModelScope weights**
 are supported. The questions and prompts are in Chinese.
 
+## Models
+
+The three FactorLLM 1.0 checkpoints evaluated in the technical report are
+Qwen3.8-27B fine-tuned on 200 examples each, from different data sources:
+
+| Model | Training data | Hugging Face | ModelScope |
+| --- | --- | --- | --- |
+| `factorllm-1.0-qwen3.8-27b-report` | Full-report factor mining | [alphaend-labs](https://huggingface.co/alphaend-labs/factorllm-1.0-qwen3.8-27b-report) | [alphaendlabs](https://modelscope.cn/models/alphaendlabs/factorllm-1.0-qwen3.8-27b-report) |
+| `factorllm-1.0-qwen3.8-27b-library` | Factor-library generation and composition | [alphaend-labs](https://huggingface.co/alphaend-labs/factorllm-1.0-qwen3.8-27b-library) | [alphaendlabs](https://modelscope.cn/models/alphaendlabs/factorllm-1.0-qwen3.8-27b-library) |
+| `factorllm-1.0-qwen3.8-27b-distill` | Backtest-selected strong-model outputs | [alphaend-labs](https://huggingface.co/alphaend-labs/factorllm-1.0-qwen3.8-27b-distill) | [alphaendlabs](https://modelscope.cn/models/alphaendlabs/factorllm-1.0-qwen3.8-27b-distill) |
+
+Each model card lists the training setup and the model's benchmark results.
+To download one, see [Open-source weights](#open-source-weights-local-backend).
+
 ## Repository layout
 
 ```text
@@ -145,10 +159,10 @@ uv run python scripts/download_models.py --models qwen3.8-27b --source modelscop
 HF_ENDPOINT=https://hf-mirror.com uv run python scripts/download_models.py --models qwen3.8-27b --source hf
 ```
 
+The fine-tuned checkpoints download the same way, for example
+`--models factorllm-1.0-qwen3.8-27b-report,factorllm-1.0-qwen3.8-27b-library`.
 Weights are written to `open_source_models/<alias>/`, matching the default
-`model_path` values in `configs/default.yaml`. The script fetches the base
-model; the fine-tuned `factorllm-1.0-qwen3.8-27b-*` checkpoints go to
-`open_source_models/<alias>/` the same way (see
+`model_path` values in `configs/default.yaml` (see
 [docs/local_models.md](docs/local_models.md)).
 
 ### Serving local models with vLLM (recommended)

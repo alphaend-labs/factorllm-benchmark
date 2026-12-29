@@ -1,6 +1,7 @@
 # FactorLLM-Benchmark
 
 [![CI](https://github.com/alphaend-labs/factorllm-benchmark/actions/workflows/ci.yml/badge.svg)](https://github.com/alphaend-labs/factorllm-benchmark/actions/workflows/ci.yml)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.41077-b31b1b.svg)](https://arxiv.org/abs/2612.41077)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12-blue.svg)](pyproject.toml)
 [![uv](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json)](https://github.com/astral-sh/uv)
@@ -8,7 +9,7 @@
 
 [English](README.md) | **简体中文**
 
-评测大语言模型量化因子挖掘能力的基准，随 FactorLLM 1.0 技术报告发布。共 250 道题，分三档，分别考察公式知识、公式的结构化修改和开放式因子挖掘：
+评测大语言模型量化因子挖掘能力的基准，随 [FactorLLM 1.0 技术报告](https://arxiv.org/abs/2612.41077)发布。共 250 道题，分三档，分别考察公式知识、公式的结构化修改和开放式因子挖掘：
 
 | 难度 | 题数 | 内容 | 评分 |
 | --- | --- | --- | --- |
@@ -260,6 +261,22 @@ uv run pytest
 
 - 不要提交 `.env`、`outputs/` 和模型权重，它们已在 `.gitignore` 里排除。
 - `summary.xlsx` 里的费用估算使用 `configs/api_pricing.yaml` 的价格，如有需要请按你自己的合同价修改。
+
+## 引用
+
+如果使用了本基准或 FactorLLM 1.0 模型，请引用技术报告：
+
+```bibtex
+@misc{jin2026factorllm10technicalreport,
+  title         = {FactorLLM1.0 Technical Report},
+  author        = {Yuehan Jin and Ziyang Xu and Kaiqi Zhong and Xiyuan Zhang and Gaochen Wu and Junhui Liu and Dingbin Huang and Hengyu Zhang and Yu Lei and Ze Gong and Dongting Xie and Zixiao Zhao and Junqing He and Yi Pang and Zhiyi Chen and Min Yang},
+  year          = {2026},
+  eprint        = {2612.41077},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2612.41077}
+}
+```
 
 ## 许可证
 

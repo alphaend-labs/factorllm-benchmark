@@ -1,0 +1,83 @@
+cff-version: 1.2.0
+message: If you use this benchmark or the FactorLLM 1.0 models, please cite the technical report.
+title: FactorLLM-Benchmark
+type: software
+version: 1.0.0
+license: Apache-2.0
+repository-code: https://github.com/alphaend-labs/factorllm-benchmark
+authors:
+  - family-names: Jin
+    given-names: Yuehan
+  - family-names: Xu
+    given-names: Ziyang
+  - family-names: Zhong
+    given-names: Kaiqi
+  - family-names: Zhang
+    given-names: Xiyuan
+  - family-names: Wu
+    given-names: Gaochen
+  - family-names: Liu
+    given-names: Junhui
+  - family-names: Huang
+    given-names: Dingbin
+  - family-names: Zhang
+    given-names: Hengyu
+  - family-names: Lei
+    given-names: Yu
+  - family-names: Gong
+    given-names: Ze
+  - family-names: Xie
+    given-names: Dongting
+  - family-names: Zhao
+    given-names: Zixiao
+  - family-names: He
+    given-names: Junqing
+  - family-names: Pang
+    given-names: Yi
+  - family-names: Chen
+    given-names: Zhiyi
+  - family-names: Yang
+    given-names: Min
+preferred-citation:
+  type: article
+  title: FactorLLM1.0 Technical Report
+  year: 2026
+  month: 12
+  journal: arXiv preprint arXiv:2612.41077
+  url: https://arxiv.org/abs/2612.41077
+  identifiers:
+    - type: other
+      value: arXiv:2612.41077
+  authors:
+    - family-names: Jin
+      given-names: Yuehan
+    - family-names: Xu
+      given-names: Ziyang
+    - family-names: Zhong
+      given-names: Kaiqi
+    - family-names: Zhang
+      given-names: Xiyuan
+    - family-names: Wu
+      given-names: Gaochen
+    - family-names: Liu
+      given-names: Junhui
+    - family-names: Huang
+      given-names: Dingbin
+    - family-names: Zhang
+      given-names: Hengyu
+    - family-names: Lei
+      given-names: Yu
+    - family-names: Gong
+      given-names: Ze
+    - family-names: Xie
+      given-names: Dongting
+    - family-names: Zhao
+      given-names: Zixiao
+    - family-names: He
+      given-names: Junqing
+    - family-names: Pang
+      given-names: Yi
+    - family-names: Chen
+      given-names: Zhiyi
+    - family-names: Yang
+      given-names: Min

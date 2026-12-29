@@ -1,6 +1,7 @@
 # FactorLLM-Benchmark
 
 [![CI](https://github.com/alphaend-labs/factorllm-benchmark/actions/workflows/ci.yml/badge.svg)](https://github.com/alphaend-labs/factorllm-benchmark/actions/workflows/ci.yml)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.41077-b31b1b.svg)](https://arxiv.org/abs/2612.41077)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12-blue.svg)](pyproject.toml)
 [![uv](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json)](https://github.com/astral-sh/uv)
@@ -9,7 +10,7 @@
 **English** | [简体中文](README.zh-CN.md)
 
 Evaluation suite for LLM-based quantitative factor mining, released with the
-FactorLLM 1.0 technical report. It measures formula knowledge, structured
+[FactorLLM 1.0 technical report](https://arxiv.org/abs/2612.41077). It measures formula knowledge, structured
 formula modification and open-ended factor mining with 250 questions in three
 tiers:
 
@@ -281,6 +282,22 @@ part of the benchmark.
   `.gitignore`.
 - Cost estimates in `summary.xlsx` use `configs/api_pricing.yaml`; update the
   prices for your own provider contract if needed.
+
+## Citation
+
+If you use this benchmark or the FactorLLM 1.0 models, please cite the technical report:
+
+```bibtex
+@misc{jin2026factorllm10technicalreport,
+  title         = {FactorLLM1.0 Technical Report},
+  author        = {Yuehan Jin and Ziyang Xu and Kaiqi Zhong and Xiyuan Zhang and Gaochen Wu and Junhui Liu and Dingbin Huang and Hengyu Zhang and Yu Lei and Ze Gong and Dongting Xie and Zixiao Zhao and Junqing He and Yi Pang and Zhiyi Chen and Min Yang},
+  year          = {2026},
+  eprint        = {2612.41077},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2612.41077}
+}
+```
 
 ## License
 
